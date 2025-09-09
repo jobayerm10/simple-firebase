@@ -13,5 +13,5 @@ You can see the codes With doing git clone
 You can practice useState
 Can play with react router, the child paths,the navlinks
 
-# For live preview I've provided the vercel link in the top right corner below the description. You can check it out from there.
+# For live preview I've provided the vercel link in the top right corner below the description. You can check it out from there. You can have access to see the data about you from the console
 
